@@ -1,7 +1,7 @@
 1. Ensure IIS is insalled with the recommended configuation: http://www.microsoft.com/web/gallery/install.aspx?appid=iis7
 1. Get the source: `git clone git@github.com:NuGet/NuGetGallery.git`
 1. Build the solution (in PowerShell): `Build-Solution.ps1`
-1. Create a new site in IIS, mapped to &lt;nuget-source%gt;\Website, on port 80 (yes, it must be port 80)
+1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)
 1. Ensure the new site's app pool is using .NET 4
 1. Ensure that app pool's identity has permission to the database specified in web.config
 1. Test the site by going to the home page

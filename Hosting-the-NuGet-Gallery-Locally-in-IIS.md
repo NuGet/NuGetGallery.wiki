@@ -17,7 +17,7 @@
 1. Ensure the new site's app pool is using .NET 4
 1. Ensure that app pool's identity has permission to the database specified in web.config (if using integrated security, otherwise just make sure to set the connection string properly).
 1. Test the site by going to the home page
-1. Once the site creates and seeds the database structure, you will likely want to update the SMTP information:
+1. Once the site creates and seeds the database structure, you will likely want to update the SMTP information. Edit the following and use it to update:
 ```sql
   UPDATE [dbo].[GallerySettings]
   SET 

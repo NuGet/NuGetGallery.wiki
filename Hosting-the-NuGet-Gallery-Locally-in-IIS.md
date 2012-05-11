@@ -37,7 +37,7 @@
 ```xml
    <add key="SmtpEnableSsl" value="false" />
 ```
-1. Build the solution (in PowerShell): `Build-Solution.ps1`
+1. Build the solution: `build.bat` from the command line (it builds to _PublishedWebSite)
 1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)
 1. Ensure the new site's app pool is using .NET 4
 1. Ensure that app pool's identity has permission to the database specified in web.config (if using integrated security, otherwise just make sure to set the connection string properly).

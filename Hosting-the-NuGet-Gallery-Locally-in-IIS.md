@@ -12,6 +12,31 @@
 			EnableSsl = true
 		};
 ```
+  * Alternatively you can make it configurable by doing the following:  
+     * NuGetGallery/Website/App_Start/IConfiguration.cs add:  
+```c#
+          bool SmtpEnableSsl { get; }
+```
+     * NuGetGallery/Website/App_Start/Configuration.cs add:  
+```c#
+        public bool SmtpEnableSsl
+        {
+            get
+            {
+                return ReadConfiguration<bool>(
+                 "SmtpEnableSsl",
+                 (value) => bool.Parse(value ?? bool.TrueString));
+            }
+        }
+```
+     * NuGetGallery/Website/App_Start/ContainerBindings.cs  around line 102 change `EnableSsl = true` to:  
+```c#
+             EnableSsl = configuration.SmtpEnableSsl,
+```
+     * In the Web.config file, add this to appSettings:  
+```xml
+   <add key="SmtpEnableSsl" value="false" />
+```
 1. Build the solution (in PowerShell): `Build-Solution.ps1`
 1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)
 1. Ensure the new site's app pool is using .NET 4

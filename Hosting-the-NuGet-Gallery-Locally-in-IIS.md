@@ -1,4 +1,4 @@
-1. Ensure IIS is insalled with the recommended configuation: http://www.microsoft.com/web/gallery/install.aspx?appid=iis7
+1. Ensure IIS is installed with the recommended configuration: http://www.microsoft.com/web/gallery/install.aspx?appid=iis7
 1. Ensure IIS URL Rewrite Engine is Installed (alternatively please remove that section from the web.config since it is only used for nuget.org).
 1. Get the source: `git clone git@github.com:NuGet/NuGetGallery.git`
 1. If you are not going to use SSL, please edit NuGetGallery/Website/Controllers/AuthenticationController.cs: remove the `[RequireRemoteHttps]` attribute from two methods surrounding Logon.

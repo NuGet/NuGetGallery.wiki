@@ -25,4 +25,5 @@ An array of strings in JSON. For example:
 ["0.1","1.0","1.1","2.0","2.1-pre"]
 ```
 
+## Notes
 We currently don't look at the Accept header or do lots of other proper HTTP API stuff. Create an issue for what needs to be fixed.

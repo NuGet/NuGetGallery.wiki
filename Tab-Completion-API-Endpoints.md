@@ -8,7 +8,7 @@ The NuGet 2.0 clients uses two API endpoints to get tab completion data.
 * `includePrerelease`: A Boolean that indicates whether package IDs that only have pre-release package versions will be included in the response.
 
 ### Response
-An array of strings in JSON. Only The first 30 results will be included in the response.
+An array of strings in JSON. Only The first 30 results will be included in the response. For example:
 ``` javascript
 ["theFirstPackageId","theSecondPackageId","theNthPackageId"]
 ```
@@ -20,7 +20,9 @@ An array of strings in JSON. Only The first 30 results will be included in the r
 * `includePrerelease`: A Boolean that indicates whether pre-release package versions will be included in the response.
 
 ### Response
-An array of strings in JSON. 
+An array of strings in JSON. For example:
 ``` javascript
 ["0.1","1.0","1.1","2.0","2.1-pre"]
 ```
+
+We currently don't look at the Accept header or do lots of other proper HTTP API stuff. Create an issue for what needs to be fixed.

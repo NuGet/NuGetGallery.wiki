@@ -31,7 +31,7 @@
 ```
      * NuGetGallery/Website/App_Start/ContainerBindings.cs  around line 102 change `EnableSsl = true` to:  
 ```c#
-             EnableSsl = configuration.SmtpEnableSsl,
+             EnableSsl = configuration.SmtpEnableSsl
 ```
      * In the Web.config file, add this to appSettings:  
 ```xml

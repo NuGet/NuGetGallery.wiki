@@ -1,7 +1,7 @@
 ## Status
 All designs specified should be considered in an early draft state and should not be viewed as final or authoritative. Feedback is highly desired.
 
-## Goals for the v3 API 
+## Goals
 
 ### Scenarios to address
 

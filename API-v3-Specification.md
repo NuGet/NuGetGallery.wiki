@@ -1,7 +1,9 @@
 ## Status
 All designs specified should be considered in an early draft state and should not be viewed as final or authoritative. Feedback is highly desired.
 
-## Goals for the v3 API (Problems to solve)
+## Goals for the v3 API 
+
+### Scenarios to address
 
 1. Can't change the client/server interaction for our clients without also affecting unknown clients 
   * An example is when we wanted to use Lucene for search 
@@ -30,7 +32,7 @@ All designs specified should be considered in an early draft state and should no
 1. Ability for client to recognize server's API version 
   * Compatibility with other galleries/feeds
 
-## Candidate list of service capabilities
+### Candidate list of service capabilities
 
 * Get list of services
 * Get list of packages

@@ -36,7 +36,7 @@
 ```
      * In the Web.config file, add this to appSettings:  
 ```xml
-   <add key="SmtpEnableSsl" value="false" />
+   <add key="Gallery.SmtpEnableSsl" value="false" />
 ```
 1. Build the solution: `build.bat` from the command line (it builds to _PackagedWebsite)
 1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)

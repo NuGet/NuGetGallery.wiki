@@ -7,11 +7,12 @@ monthly downloads statistics line graph should have tool tip for actual amounts 
 • Opened by johnataylor 8 hours ago 
 
         </td>
-    </tr>
-</table>
+        <td>
 
 Pull Request #1668: initial commit 
 
+        </td>
+        <td>
 
 • Verify tool tips  across browsers (IE7+, C, FF, S, O)
 • Culture-specific scenarios for decimal separators:
@@ -20,14 +21,23 @@ Pull Request #1668: initial commit
 • Accessibility spot-check
 • Screen reader compatibility (JAWS, NVDA)
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1659 
 Integrate Microsoft.Owin.Security 
 
 • Opened by anurse 5 days ago 
 
+        </td>
+        <td>
+
 Pull Request #1667: Integrate Microsoft.Owin.Security 
+
+        </td>
+        <td>
 
 • Verify Andrew's test note scenarios (below)
 • Perform P0 scenarios with RequireSSL turned on and off on the server.
@@ -51,12 +61,18 @@ Andrew's Test Notes
 	•  Log in, then navigate to "http://[nuget site root]/" -> Redirects to SSL Homepage
 	•  Log off, verify that the following Cookies are NOT present: ".AspNet.Cookies", ".ForceSSL"
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1648 
 Background image is not shown for the error page layout Priority - 2 3 - Merged to Dev 
 
 • Opened by TimLovellSmith 10 days ago 
+
+        </td>
+        <td>
 
 TimLovellSmith referenced this issue from a commit 10 days ago 
 	TimLovellSmith 	Fix #1648 - error page looking wrong with no background image. 	4da78f3 
@@ -65,24 +81,39 @@ TimLovellSmith referenced this issue from a commit 6 days ago
 	TimLovellSmith 	Merge pull request #1649 from NuGet/tilovell/1648-fixErrorPageLayout … 	fbb4cf8
 		Fix #1648 - error page looking wrong with no background image.
 
+        </td>
+        <td>
+
 • Verify with different error pages (404, 500)
 • Verify across browsers (IE7+, C, FF, S, O)
 • Accessibility spot-check
 • Screen reader compatibility (JAWS, NVDA)
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1647 
 Unlisted Packages' pages erroneously show notice that a prerelease version is available Priority - 2 3 - Merged to Dev 
 
 • Opened by claycompton 10 days ago 
 
+        </td>
+        <td>
+
 Pull Request #1654: Fixes # 1647 - erroneous message that a newer prerelease package is avai... 
+
+        </td>
+        <td>
 
 • Verify repro scenario
 • Verify all combinations of latest, pre-release, and pending edit on different packages, verify correct messages are shown in each case.
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1646 
 Packages don't appear on users' /account/Packages pages if all versions are unlisted 3 - Merged to Dev 
@@ -95,10 +126,14 @@ Manage my packages page broken Priority - 1 3 - Merged to Dev
 • Opened by bhuvak 3 months ago 
 • 1 comment 
 
+        </td>
+        <td>
 
 Pull Request #1624: Manage packages page / user profile broken 
 Pull Request #1653: Tilovell/1370 manage packages page broken for bhuva 
 
+        </td>
+        <td>
 
 • Upload multiple versions of a package, unlist all of them, verify latest unlisted package is shown for the package page.
 • Unlist selected versions of a package, verify:
@@ -114,7 +149,10 @@ Pull Request #1653: Tilovell/1370 manage packages page broken for bhuva
 • Accessibility spot-check
 • Screen reader compatibility (JAWS, NVDA)
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1620 
 Client side issues for invalid urls on verify package page Priority - 2 2 - In Review 
@@ -122,8 +160,13 @@ Client side issues for invalid urls on verify package page Priority - 2 2 - In R
 • Opened by TimLovellSmith 19 days ago 
 • 8 comments 
 
+        </td>
+        <td>
+
 Pull Request #1658: Tilovell/1620 url validation problems on verify page 
 
+        </td>
+        <td>
 
 • Hack invalid URLs in the NuSpec file and confirm E2E experience with uploading in the Gallery
 	• Icon URL
@@ -137,7 +180,10 @@ Pull Request #1658: Tilovell/1620 url validation problems on verify page
 	• Not an object / 404
 • Verify equivalent experience with 'nuget push'
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1608 
 Sign In / Register Feedback Priority - 2 2 - In Review 
@@ -145,7 +191,13 @@ Sign In / Register Feedback Priority - 2 2 - In Review
 • Opened by jeffhandley 24 days ago 
 • 1 comment 
 
+        </td>
+        <td>
+
 Pull Request #1660: Update the registration/sign-in process in line with Jeff's latest feedback 
+
+        </td>
+        <td>
 
 • Verify each of the scenarios in Jeff's original bug.
 • Verify across browsers (IE7+, C, FF, S, O)
@@ -165,14 +217,23 @@ From Jeff's bug:
 10. The link to gravatar.com on the Edit Profile page is coded directly to http://en.gravatar.com - it should just be www.gravatar.com 
 11. Confirmation Required needs to say "upload a package or contact a package owner"
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #1594 
 Remove old code from Credentials table 
 
 • Opened by anurse a month ago 
 
+        </td>
+        <td>
+
 Pull Request #1597: [Final Code, but not ready to merge] Credentials Table 
+
+        </td>
+        <td>
 
 • Verify sanity scenarios before and after populating the credentials table.
 	• Viewing API key
@@ -185,7 +246,10 @@ Pull Request #1597: [Final Code, but not ready to merge] Credentials Table
 • Force a user to have more than one valid-looking credential in the new credentials table, verify scenarios above.
 • Force a user to have no entry in the credentials table, verify handling of core scenarios above.
 
-
+        </td>
+    </tr>
+    <tr>
+        <td>
 
 • #403 
 Change the version-less package page to show the latest stable, while giving users a good indication that there's a pre-release version available Priority - 1 3 - Merged to Dev Epic - Site Redesign 

@@ -2,9 +2,9 @@
     <tr>
         <td>
 
-- #1669 
+* #1669 
 monthly downloads statistics line graph should have tool tip for actual amounts to be seen 
-- Opened by johnataylor 8 hours ago 
+* Opened by johnataylor 8 hours ago 
 
         </td>
         <td>

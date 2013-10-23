@@ -1,6 +1,14 @@
+<table>
+    <tr>
+        <td>
+
 • #1669 
 monthly downloads statistics line graph should have tool tip for actual amounts to be seen 
 • Opened by johnataylor 8 hours ago 
+
+        </td>
+    </tr>
+</table>
 
 Pull Request #1668: initial commit 
 

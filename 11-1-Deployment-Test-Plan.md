@@ -257,7 +257,13 @@ Change the version-less package page to show the latest stable, while giving use
 • Opened by half-ogre 2 years ago 
 • 7 comments 
 
+        </td>
+        <td>
+
 Pull Request #1626: Tilovell/403 latest stable should be default package version seen 
+
+        </td>
+        <td>
 
 • Create packages whose versions have the following attributes: 
 	• Latest version is pre-release
@@ -280,4 +286,6 @@ Pull Request #1626: Tilovell/403 latest stable should be default package version
 	• Push package
 	• Install package
 
-
+        </td>
+    </tr>
+</table>

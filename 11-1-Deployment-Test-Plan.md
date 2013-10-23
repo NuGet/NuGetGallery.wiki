@@ -21,11 +21,11 @@ Pull Request #1668: initial commit
 Verify tool tips  across browsers (IE7+, C, FF, S, O)
 </li><li>
 Culture-specific scenarios for decimal separators:
-<li>
+<ul><li>
 	German
 </li><li>
 	Hindi
-</li></li><li>
+</li></ul><li>
 Accessibility spot-check
 </li><li>
 Screen reader compatibility (JAWS, NVDA)

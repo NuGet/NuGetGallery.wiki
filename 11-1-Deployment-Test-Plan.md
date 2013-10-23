@@ -1,4 +1,3 @@
-
 <table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
  style='margin-left:15.5pt;border-collapse:collapse;border:none;mso-border-alt:
  solid #A3A3A3 1.0pt;mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in'>
@@ -53,7 +52,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'>Verify
-  tool tips<span style='mso-spacerun:yes'>  </span>across browsers (IE7+, C,
+  tool tips<span style='mso-spacerun:yes'>  </span>across browsers (IE7+, C,
   FF, S, O)</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:14.75pt;text-indent:-.25in;mso-list:
   l0 level3 lfo1;tab-stops:list 1.5in;vertical-align:middle'><![if !supportLists]><span
@@ -272,7 +271,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Create some SHA1-password users before
+  style='mso-spacerun:yes'> </span>Create some SHA1-password users before
   deployment (I'll send out instructions)</span><span style='mso-fareast-font-family:
   "Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
@@ -282,7 +281,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Log in with various users having PBKDF2
+  style='mso-spacerun:yes'> </span>Log in with various users having PBKDF2
   (&quot;new&quot;) and SHA1 (&quot;old&quot;) passwords, verify that SHA1
   passwords are replaced (instructions to come)</span><span style='mso-fareast-font-family:
   "Times New Roman"'><o:p></o:p></span></p>
@@ -293,7 +292,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Log off and try to directly hit a URL like
+  style='mso-spacerun:yes'> </span>Log off and try to directly hit a URL like
   &quot;/account&quot;, verify redirect to login page and redirect back to
   &quot;/account&quot; after login</span><span style='mso-fareast-font-family:
   "Times New Roman"'><o:p></o:p></span></p>
@@ -304,7 +303,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Upload packages through the GUI</span><span
+  style='mso-spacerun:yes'> </span>Upload packages through the GUI</span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
   l0 level3 lfo1;tab-stops:list 1.5in;vertical-align:middle'><![if !supportLists]><span
@@ -313,7 +312,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Upload packages through NuGet push API</span><span
+  style='mso-spacerun:yes'> </span>Upload packages through NuGet push API</span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
   l0 level3 lfo1;tab-stops:list 1.5in;vertical-align:middle'><![if !supportLists]><span
@@ -322,7 +321,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Use NuGet push with no API Key -&gt; Get
+  style='mso-spacerun:yes'> </span>Use NuGet push with no API Key -&gt; Get
   Username prompt</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
   l0 level3 lfo1;tab-stops:list 1.5in;vertical-align:middle'><![if !supportLists]><span
@@ -331,7 +330,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Use NuGet push with bogus API Key -&gt; Get
+  style='mso-spacerun:yes'> </span>Use NuGet push with bogus API Key -&gt; Get
   Forbidden response</span><span style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
   l0 level3 lfo1;tab-stops:list 1.5in;vertical-align:middle'><![if !supportLists]><span
@@ -340,7 +339,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Use NuGet push with API key that doesn't own
+  style='mso-spacerun:yes'> </span>Use NuGet push with API key that doesn't own
   package -&gt; Get Forbidden response</span><span style='mso-fareast-font-family:
   "Times New Roman"'><o:p></o:p></span></p>
   <p class=MsoNormal style='margin-left:41.75pt;text-indent:-.25in;mso-list:
@@ -350,7 +349,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Log in, then navigate to &quot;</span><span
+  style='mso-spacerun:yes'> </span>Log in, then navigate to &quot;</span><span
   style='mso-fareast-font-family:"Times New Roman"'><a
   href="http://[nuget%20site%20root]/"><span style='font-size:11.0pt;
   font-family:"Calibri","sans-serif"'>http://[nuget site root]/</span></a></span><span
@@ -364,7 +363,7 @@
   style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </span></span></span><![endif]><span dir=LTR></span><span style='font-size:
   11.0pt;font-family:"Calibri","sans-serif";mso-fareast-font-family:"Times New Roman"'><span
-  style='mso-spacerun:yes'> </span>Log off, verify that the following Cookies
+  style='mso-spacerun:yes'> </span>Log off, verify that the following Cookies
   are NOT present: &quot;.AspNet.Cookies&quot;, &quot;.ForceSSL&quot;</span><span
   style='mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
   </td>

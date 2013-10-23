@@ -2,9 +2,12 @@
     <tr>
         <td>
 
-* #1669 
-monthly downloads statistics line graph should have tool tip for actual amounts to be seen 
+<ul><li>
+ #1669 
+monthly downloads statistics line graph should have tool tip for actual amounts to be seen
+</li><li>
 * Opened by johnataylor 8 hours ago 
+</li></ul>
 
         </td>
         <td>
@@ -14,12 +17,19 @@ Pull Request #1668: initial commit
         </td>
         <td>
 
-- Verify tool tips  across browsers (IE7+, C, FF, S, O)
-- Culture-specific scenarios for decimal separators:
-	- German
-	- Hindi
-- Accessibility spot-check
-- Screen reader compatibility (JAWS, NVDA)
+<ul><li>
+Verify tool tips  across browsers (IE7+, C, FF, S, O)
+</li><li>
+Culture-specific scenarios for decimal separators:
+<li>
+	German
+</li><li>
+	Hindi
+</li></li><li>
+Accessibility spot-check
+</li><li>
+Screen reader compatibility (JAWS, NVDA)
+</li></ul>
 
         </td>
     </tr>

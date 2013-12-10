@@ -5,3 +5,5 @@ This is a list of test plans for the NuGet Gallery.  As general guidance, the te
 [11/15 Deployment Test Plan](https://github.com/NuGet/NuGetGallery/wiki/11-15-Deployment-Test-Plan)
 
 [12/6 Deployment Test Plan](https://github.com/NuGet/NuGetGallery/wiki/12-6-Deployment-Test-Plan)
+
+[12/20 Deployment Test Plan](https://github.com/NuGet/NuGetGallery/wiki/12-20-Deployment-Test-Plan)

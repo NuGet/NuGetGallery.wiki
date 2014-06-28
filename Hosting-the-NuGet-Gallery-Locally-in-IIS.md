@@ -9,7 +9,7 @@
 1. Open Visual Studio 2012/2013 and open Package Manager Console
 1. Edit the settings in the Web.config to match your setup, specifically the database connection string and the email settings.
 1. Ensure that the default project is NuGetGallery and go to the Package Manager Console
-1. Run the command Update-Database
+1. Run the command `Update-Database`
 1. If you are not going to use SSL, please edit NuGetGallery/Controllers/AuthenticationController.cs: remove the `[RequireSsl]` attribute from two methods surrounding Logon.
 1. Select the Publish command from NuGetGallery and select Custom, enter the details of the server/site you created and publish it
 1. Test the site by going to the home page

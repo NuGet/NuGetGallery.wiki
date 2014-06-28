@@ -3,12 +3,15 @@
 1. Ensure that the .NET Framework 4.5 is installed: http://www.microsoft.com/en-us/download/details.aspx?id=30653
 1. If you don't have Visual Studio 2012 installed, you will need to install the [.NET Framework 4.5 Software Development Kit](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx) in order to get the reference assemblies: http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx (uncheck all other components and install only the .NET Framework 4.5 SDK if you are on Windows 7 or Windows Server 2008/R2)
 1. Get the source: `git clone git@github.com:NuGet/NuGetGallery.git`
-1. If you are not going to use SSL, please edit NuGetGallery/Website/Controllers/AuthenticationController.cs: remove the `[RequireSsl]` attribute from two methods surrounding Logon.
-1. Build the solution: `build.bat` from the command line (it builds to _PackagedWebsite)
 1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)
 1. Ensure the new site's app pool is using .NET 4
-1. Edit the settings in the Web.config to match your setup, specifically the database connection string and the email settings.
 1. Ensure that app pool's identity has permission to the database specified in web.config (if using integrated security, otherwise just make sure to set the connection string properly).
+1. Open Visual Studio 2012/2013 and open Package Manager Console
+1. Edit the settings in the Web.config to match your setup, specifically the database connection string and the email settings.
+1. Ensure that the default project is NuGetGallery and go to the Package Manager Console
+1. Run the command Update-Database
+1. If you are not going to use SSL, please edit NuGetGallery/Controllers/AuthenticationController.cs: remove the `[RequireSsl]` attribute from two methods surrounding Logon.
+1. Select the Publish command from NuGetGallery and select Custom, enter the details of the server/site you created and publish it
 1. Test the site by going to the home page
 1. Test the API by `nuget push <package> -source http://localhost/api/v2/package -apikey <apikey>`
 

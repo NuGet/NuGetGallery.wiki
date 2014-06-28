@@ -3,7 +3,7 @@
 1. Ensure that the .NET Framework 4.5 is installed: http://www.microsoft.com/en-us/download/details.aspx?id=30653
 1. If you don't have Visual Studio 2012 installed, you will need to install the [.NET Framework 4.5 Software Development Kit](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx) in order to get the reference assemblies: http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx (uncheck all other components and install only the .NET Framework 4.5 SDK if you are on Windows 7 or Windows Server 2008/R2)
 1. Get the source: `git clone git@github.com:NuGet/NuGetGallery.git`
-1. Create a new site in IIS, mapped to &lt;nuget-source&gt;\Website, on port 80 (yes, it must be port 80)
+1. Create a new site in IIS, on port 80 (yes, it must be port 80)
 1. Ensure the new site's app pool is using .NET 4
 1. Ensure that app pool's identity has permission to the database specified in web.config (if using integrated security, otherwise just make sure to set the connection string properly).
 1. Open Visual Studio 2012/2013 and open Package Manager Console

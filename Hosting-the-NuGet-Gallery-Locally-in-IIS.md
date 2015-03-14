@@ -11,8 +11,7 @@
 1. Ensure that the default project is NuGetGallery and go to the Package Manager Console
 1. Run the command `Update-Database`
 1. If you are not going to use SSL, please edit NuGetGallery/Controllers/AuthenticationController.cs: remove the `[RequireSsl]` attribute from two methods surrounding Logon.
-1. Edit the `dbo.GallerySettings` table in Microsoft SQL Server Management Studio so that the SMTP settings, gallery owner name, and gallery owner email are set up appropriately. You may also want users to confirm their email addresses.
-1. Select the Publish command from NuGetGallery and select Custom, enter the details of the server/site you created and publish it OR you can build the site and take the compiled bits and set them up yourself in IIS.
+1. Select the Publish command from NuGetGallery and select Custom, enter the details of the server/site you created and publish it
 1. Test the site by going to the home page
 1. Test the API by `nuget push <package> -source http://localhost/api/v2/package -apikey <apikey>`
 

@@ -1,7 +1,7 @@
 Currently the following 2 are managed through support requests and should be part of Package Owner's Account Management Experience
 # 1. Changing nuget.org username
 * This must be fairly straightforward to implement. We already support package owners to update the email address associated with their account on their own. However the username can be updated only by the team and tracked through a support request email. Similar to updating the email address, package owners must be able to choose a new, non-conflicting username if they wish to. 
-## * Open questions
+## Open questions
 * * Are there Lucene index rebuild issues if username changes
 * * Privacy/ Security Concerns?
 * * Conflicting names coming through at the same time? 

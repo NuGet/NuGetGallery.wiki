@@ -1,6 +1,6 @@
 # Deployments
 
-This page lists past services deployments as well as planned deployments.
+This page lists planned services deployments as well as past deployments.
 
 ## Planned deployments
 

@@ -1,5 +1,3 @@
-# Deployments
-
 This page lists planned services deployments as well as past deployments.
 
 ## Planned deployments

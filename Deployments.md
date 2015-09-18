@@ -11,6 +11,7 @@ This page lists planned services deployments as well as past deployments.
 
 ## Past deployments
 
+* **note: we have not tracked deployments on GitHub here**
 * Aug 05, 2014 - [D17: Deploy Metrics Service to production #2275](https://github.com/NuGet/NuGetGallery/issues/2275)
 * Jul 24, 2014 - [D16: Deploy V2Gallery to production for Metrics Service #2261](https://github.com/NuGet/NuGetGallery/issues/2261)
 * Jul 17, 2014 - [Deploy D13 to production #2254](https://github.com/NuGet/NuGetGallery/issues/2254)
@@ -25,5 +26,3 @@ This page lists planned services deployments as well as past deployments.
 * May 01, 2014 - [Deploy D3 to Production #2100](https://github.com/NuGet/NuGetGallery/issues/2100)
 * Apr 21, 2014 - [Deploy D2 to Production #2072](https://github.com/NuGet/NuGetGallery/issues/2072)
 * Apr 16, 2014 - [Deploy D1 to Production #2055](https://github.com/NuGet/NuGetGallery/issues/2055)
-
-*Note: we have not always tracked deployments before September 15, 2015.*

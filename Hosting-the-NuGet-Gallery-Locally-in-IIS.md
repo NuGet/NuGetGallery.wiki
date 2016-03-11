@@ -9,7 +9,7 @@
 1. Open Visual Studio 2012/2013 and open Package Manager Console
 1. Edit the settings in the Web.config to match your setup, specifically the database connection string and the email settings.
 1. Ensure that the default project is NuGetGallery and go to the Package Manager Console
-1. Run the command `Update-Database`
+1. Run the command `Update-Database -ConfigurationType MigrationsConfiguration`
 1. If you are not going to use SSL, please edit NuGetGallery/Controllers/AuthenticationController.cs: remove the `[RequireSsl]` attribute from two methods surrounding Logon.
 1. Edit the `dbo.GallerySettings` table in Microsoft SQL Server Management Studio so that the SMTP settings, gallery owner name, and gallery owner email are set up appropriately. You may also want users to confirm their email addresses.
 1. Select the Publish command from NuGetGallery and select Custom, enter the details of the server/site you created and publish it OR you can build the site and take the compiled bits and set them up yourself in IIS.

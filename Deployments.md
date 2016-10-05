@@ -4,7 +4,7 @@ This page lists planned services deployments as well as past deployments.
 
 *note: dates are planned dates - actual deployment date may differ*
 
-* [Deployment 2016.08 #3196](https://github.com/NuGet/NuGetGallery/issues/3196)
+* Deployment [Deployment 2016.10 #3268](https://github.com/NuGet/NuGetGallery/issues/3268)
 
 ## Past deployments
 

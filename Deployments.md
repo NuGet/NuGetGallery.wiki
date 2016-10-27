@@ -8,6 +8,7 @@ This page lists planned services deployments as well as past deployments.
 
 ## Past deployments
 
+* Oct 27, 2016 - [Deployment 2016.10 #3268](https://github.com/NuGet/NuGetGallery/issues/3268)
 * Oct 05, 2016 - [Deployment 2016.08 #3196](https://github.com/NuGet/NuGetGallery/issues/3196)
 * Aug 23, 2016 - [Deployment 2016.07 #3106](https://github.com/NuGet/NuGetGallery/issues/3090)
 * Jun 29, 2016 - [Deployment 2016.06 #3106](https://github.com/NuGet/NuGetGallery/issues/3106)

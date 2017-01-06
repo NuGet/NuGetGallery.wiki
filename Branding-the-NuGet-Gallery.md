@@ -29,9 +29,9 @@ For adding any new Views to the re-branded Gallery use the following instruction
 
 1. Copy the directory structure under the `Views` folder of the view you are overwriting exactly under the `Branding` folder.
 
-		/Views/Packages/UploadPackage.cshtml
+		/Views/Packages/Manage/UploadPackage.cshtml
 		maps to
-		/Branding/Packages/UploadPackage.cshtml
+		/Branding/Packages/Manage/UploadPackage.cshtml
 
 2. Create the new Razor file there.
 3. Build and Run the Project.
@@ -72,11 +72,11 @@ In this example, the Upload Package page will be re-branded to contain unique la
 
 First note the folder structure of the original Upload Package page.
 
-![picture of the folder structure under views of Packages/uploadPackage](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage1.JPG)
+![picture of the folder structure under views of Packages/Manage/uploadPackage](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage1.JPG)
 
-Also notice that on F5, if you navigate to `http://nuget.localtest.me/packages/upload` you see the content from the uploadPackage page.
+Also notice that on F5, if you navigate to `http://nuget.localtest.me/packages/manage/upload` you see the content from the uploadPackage page.
 
-![screenshot of http://nuget.localtest.me/packages/upload] (https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage2.JPG)
+![screenshot of http://nuget.localtest.me/packages/manage/upload] (https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage2.JPG)
 
 Create a matching folder structure (including the Views folder, under branding)
 
@@ -84,11 +84,11 @@ Create a matching folder structure (including the Views folder, under branding)
 
 Create a new .cshtml file named `uploadPackage.cshtml` under the new `Branding/Views/Packages` Area path.  Then modify the file to the new desired values.
 
-![screenshot showing both the editor and the solution explorer with the new Branding/Views/Packages/uploadPackage.cshtml page](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage4.JPG)
+![screenshot showing both the editor and the solution explorer with the new Branding/Views/Packages/Manage/uploadPackage.cshtml page](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage4.JPG)
 
-When we now refresh the `http://nuget.localtest.me/packages/upload` page in the browser, the new content from the `Branding/Views/Packages/uploadPackage.cshtml` is displayed.
+When we now refresh the `http://nuget.localtest.me/packages/manage/upload` page in the browser, the new content from the `Branding/Views/Packages/uploadPackage.cshtml` is displayed.
 
-![screenshot of the browser displaying the new http://nuget.localtest.me/packages/upload page, with the re-branding override](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage5.JPG)
+![screenshot of the browser displaying the new http://nuget.localtest.me/packages/manage/upload page, with the re-branding override](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/uploadpackage5.JPG)
 
 That's all.
 
@@ -115,7 +115,7 @@ Pre-reqs:
 
 Go into Visual Studio, and run the NuGetGallery (F5).  In the browser navigate to the page you want to alter.  In this example we will use the Upload Package page. Notice at the bottom left of the browser window there is a semi-transparent overlay.
 
-![Screenshot of the browser on the nuget.localtest.me/packages/upload page](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/browserlink1.jpg)
+![Screenshot of the browser on the nuget.localtest.me/packages/manage/upload page](https://raw.githubusercontent.com/NuGet/NuGetDocs/master/NuGet.Docs/images/Contribute/browserlink1.jpg)
 
 Either click the inspect element or use the keyboard shortcut (`Ctrl+Alt+I`).  Make sure that you can see both Visual Studio and the browser.  Now hover over the page to see which file generated which parts of the page.
 

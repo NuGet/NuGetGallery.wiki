@@ -3,10 +3,11 @@ This page lists planned services deployments as well as past deployments.
 ## Planned deployments
 
 *note: dates are planned dates - actual deployment date may differ*
-* May 24, 2017 - [Deployment 2017.05.24 #3949](https://github.com/NuGet/NuGetGallery/issues/3949)
 
 ## Past deployments
 
+* May 24, 2017 - [Deployment 2017.05.24 #3949](https://github.com/NuGet/NuGetGallery/issues/3949)
+* May 3, 2017 - [Deployment 2017.05.03 #3830](https://github.com/NuGet/NuGetGallery/issues/3830)
 * April 12, 2017 - [Deployment 2017.04.12 #3718](https://github.com/NuGet/NuGetGallery/issues/3718)
 * March 28, 2017 - [Deployment 2017.03.22 #3611](https://github.com/NuGet/NuGetGallery/issues/3611)
 * Feb 14, 2017 - [Deployment 2017.01.30 #3510](https://github.com/NuGet/NuGetGallery/issues/3510)

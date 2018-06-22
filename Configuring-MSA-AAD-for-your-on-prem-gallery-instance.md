@@ -1,4 +1,4 @@
-
+NuGet Gallery uses [AzureActiveDirectoryV2](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-appmodel-v2-overview) common endpoint for authentication. 
 1. Register an app for authenticating with your AAD
    - Sign in with your work/personal account on https://apps.dev.microsoft.com
 2. Goto Application Registration Portal tab

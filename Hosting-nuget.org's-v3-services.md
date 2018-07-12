@@ -1,4 +1,5 @@
 ⚠️ This guide does not cover how to setup the search service
+
 ⚠️ This guide is a work in progress. Please report any issues you encounter here: https://github.com/NuGet/NuGetGallery/issues
 
 To setup nuget.org's v3 services you will need to:

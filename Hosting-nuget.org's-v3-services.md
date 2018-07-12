@@ -1,15 +1,19 @@
+⚠️ This guide is a work in progress. Please report any issues you encounter here: https://github.com/NuGet/NuGetGallery/issues
+
+To setup nuget.org's v3 services you will need to:
+
 1. Setup at least one machine
 2. Setup an Azure Blob Storage account with the following containers:
-  a. "index" - Hosts [the service index](https://docs.microsoft.com/en-us/nuget/api/service-index)
-  b. "packages" - The Gallery's copy of NuGet packages, used by v3's ingestion pipeline
-  c. "catalog" - This hosts the [catalog resource](https://docs.microsoft.com/en-us/nuget/api/catalog-resource)
-  d. "registration" - This hosts the [metadata resource](https://docs.microsoft.com/en-us/nuget/api/registration-base-url-resource)
-  e. "flat-container" - This hosts the [package content resource](https://docs.microsoft.com/en-us/nuget/api/package-base-address-resource)
-  f. "auditing" - This stores package deletions from Gallery, used to populate the catalog
+    1. "index" - Hosts [the service index](https://docs.microsoft.com/en-us/nuget/api/service-index)
+    2. "packages" - The Gallery's copy of NuGet packages, used by v3's ingestion pipeline
+    3. "catalog" - This hosts the [catalog resource](https://docs.microsoft.com/en-us/nuget/api/catalog-resource)
+    4. "registration" - This hosts the [metadata resource](https://docs.microsoft.com/en-us/nuget/api/registration-base-url-resource)
+    5. "flat-container" - This hosts the [package content resource](https://docs.microsoft.com/en-us/nuget/api/package-base-address-resource)
+    6. "auditing" - This stores package deletions from Gallery, used to populate the catalog
 3. Run the [Gallery](https://github.com/NuGet/NuGetGallery)
-  a. Configure `StorageType` to be `AzureStorage`  [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L27)
-  b. Configure the Gallery to point to the "packages" container [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L33)
-  c. Configure the Gallery to point to the "auditing" container [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L29)
+    1. Configure `StorageType` to be `AzureStorage`  [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L27)
+    2. Configure the Gallery to point to the "packages" container [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L33)
+    3. Configure the Gallery to point to the "auditing" container [here](https://github.com/NuGet/NuGetGallery/blob/master/src/NuGetGallery/Web.config#L29)
 4. Build [NuGet.Services.Metadata](https://github.com/NuGet/NuGet.Services.Metadata)
 5. Deploy the built `ng.exe` and all of its DLLs to your machine
 6. Run the `feed2catalog` job to populate the catalog resource:

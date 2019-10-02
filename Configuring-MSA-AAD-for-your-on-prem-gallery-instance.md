@@ -1,14 +1,13 @@
 NuGet Gallery uses [AzureActiveDirectoryV2](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-appmodel-v2-overview) common endpoint for authentication. 
 1. Register an app for authenticating with your AAD
    - Sign in with your work/personal account on https://aka.ms/AppRegistrations
-2. Goto Application Registration Portal tab
-3. Under "Converged Applications" click "Add an app"
+2. Goto App registrations Portal tab
+3. Click on `+ New registration` button.
 4. Give a name.
-5. Under platforms section, create a web platform if one doesn't exist
-6. Check `Allow implicit flow` and `Restrict token issuing to this app`
-7. Under target domain add: `<Your domain>` eg: `nuget.org`
-8. Under Redirect URIs: `https://<Yourdomain>/users/account/authenticate/return` (NOTE: this is a must format otherwise it will give error, also note the 'https')
-9. Note down `ApplicationId` and `Application secret`.
+5. Select `Accounts in any organizational directory(any AAD - Multitenant) and personal Microsoft accounts (e.g. Skype, Xbox)`
+6. Under Redirect URIs `Web` option: `https://<Yourdomain>/users/account/authenticate/return` (NOTE: this is a must format otherwise it will give error, also note the 'https')
+7. Note down `ApplicationId` 
+8. Go to `Certificates & Secrets` tab, create a `+ New client secret`. Note this down as the `Application secret`.
 10. In your local nuget gallery instance, set the values copied in step 9 in `web.config` for Keys:
 ```
 Auth.AzureActiveDirectoryV2.ClientId = <ApplicationId>

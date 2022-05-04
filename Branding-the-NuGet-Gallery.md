@@ -14,7 +14,7 @@ Follow the instructions on setting up a local version of the NuGet Gallery [here
 
 1. First fork the gallery from the main fork to your own version.  This can be accomplished be clicking the fork button at the top of the GitHub page for the NuGet Gallery Repository.
 2. When you clone down, you will use the url of your own fork of the gallery, not the main NuGetGallery fork.
-3. After cloning add a reference to the main NuGetGallery repository by typing `git add remote nuget https://gitub.com/NuGet/NuGetGallery.git` in your GitBash/Powershell terminal.
+3. After cloning add a reference to the main NuGetGallery repository by typing `git add remote nuget https://github.com/NuGet/NuGetGallery.git` in your GitBash/Powershell terminal.
 
 ### Modify the web.config
 
